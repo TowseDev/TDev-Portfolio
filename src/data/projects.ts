@@ -291,6 +291,71 @@ export const projects: Project[] = [
     featured: true,
     displayOrder: 5,
   },
+  {
+    id: "the-greasy-nipple",
+    slug: "the-greasy-nipple",
+    title: "The Greasy Nipple Gift Shack",
+    category: "Ecommerce Website",
+    projectType: "WooCommerce store and ongoing marketing",
+    sector: "Automotive lifestyle / ecommerce",
+  
+    summary:
+      "A WooCommerce store for a petrolhead clothing and gifts brand, backed by ongoing email, social content and analytics support.",
+  
+    overview:
+      "The Greasy Nipple Gift Shack is a Big Boolies brand selling clothing, accessories and gifts for petrolheads. TDev Digital designed and launched its standalone online shop and continues to support the team with campaigns, content and reporting.",
+  
+    problem:
+      "The brand needed a shop that captured its workshop humour and made a growing range of clothing, stickers and gifts easy to browse and buy. It also needed a way to bring customers to the new shop from its own social channels and the wider Big Boolies audience.",
+  
+    whatWeBuilt:
+      "We designed and launched a dedicated WooCommerce store, then stayed involved to help the team promote products and see how customers were finding the shop.",
+  
+    whatWeBuiltItems: [
+      "A mobile-friendly storefront with dedicated product categories",
+      "Product pages for clothing, accessories and gifts",
+      "Stripe payment integration",
+      "Email marketing setup and campaigns in Brevo",
+      "Social content planning across The Greasy Nipple and Big Boolies channels",
+      "Ecommerce tracking and ongoing performance reporting",
+    ],
+  
+    technicalApproach:
+      "We built the shop with WordPress, WooCommerce and Kadence, giving the team a straightforward way to manage products, stock and orders. We set up Stripe for payments and configured Google Analytics 4 through Google Tag Manager to track product views and purchases, with Complianz handling cookie consent.",
+  
+    outcome:
+      "The Greasy Nipple now has a dedicated shop and a direct route to purchase from its social and email campaigns. The team can run promotions through its own storefront and use product and campaign data to decide what to feature next.",
+  
+    keyPoints: [
+      "Standalone WooCommerce store for a Big Boolies brand",
+      "Storefront designed around the brand’s workshop humour",
+      "Stripe checkout and Brevo email campaigns",
+      "Ongoing social content and performance reporting",
+    ],
+  
+    services: [
+      "Ecommerce design and development",
+      "Email marketing",
+      "Social content planning",
+      "Analytics and reporting",
+      "Ongoing website support",
+    ],
+  
+    stack: [
+      "WordPress",
+      "WooCommerce",
+      "Kadence",
+      "Stripe",
+      "Brevo",
+      "Google Analytics 4",
+      "Google Tag Manager",
+    ],
+  
+    liveUrl: "https://thegreasynipple.com",
+    featuredImage: "/projects/thegreasynipple-preview.png",
+    featured: true,
+    displayOrder: 6,
+  },
 ];
 
 export function getFeaturedProjects(): Project[] {
@@ -309,6 +374,7 @@ export function getSelectedWorkProjects(): Project[] {
     "alchemy-ferns",
     "virtue-developments",
     "stay-at-filey",
+    "the-greasy-nipple",
   ];
 
   return slugs
